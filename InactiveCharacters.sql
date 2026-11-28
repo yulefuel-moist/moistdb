@@ -78,11 +78,26 @@ WITH cte_inactive AS (
         'Shilwa',
         'Krits',
         'Snoillim',
+        'Sno',
+        'Grimmi',
+        'Haawtxd',
+        'Ixiian',
+        'Treefîddy',
+        'Schwabi',
         'Alea',
         'Aminth',
         'Gangrecoeur',
         'Olibanum',
-        'Mssingno'
+        'Mssingno',
+        'Ashbringerr',
+        'Symm',
+        'Flaggermus',
+        'Mikhalion',
+        'Disponenten',
+        'Highlordbane',
+        'Vallon',
+        'Caesartje',
+        'Tripplex'
     )
     UNION
     SELECT * FROM InactiveCharacters

@@ -97,7 +97,13 @@ WITH cte_inactive AS (
         'Highlordbane',
         'Vallon',
         'Caesartje',
-        'Tripplex'
+        'Tripplex',
+        'Calion',
+        'Kennor',
+        'Zaiterlo',
+        'Snedskaft',
+        'Gïovanni',
+        'Kwipe'
     )
     UNION
     SELECT * FROM InactiveCharacters

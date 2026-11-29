@@ -9,7 +9,7 @@ Here you will find tools for managing the SR points system. All data are stored 
 - Open `MoistDBGui.exe` and follow the instructions to add new SR pages or item awrds (or both).
 - Call `GenerateHtml.exe` to create HTML pages with the updated points.
 - Call `git commit -m "<your commit message>"` followed by `git push`.
-  - 4.a For Github Desktop: Write a summary (lower left) and press `Commit <X> files to main`. Then click `Push origin` near the top window.
+  - For Github Desktop: Write a summary (lower left) and press `Commit <X> files to main`. Then click `Push origin` near the top window.
 
 ## Tools
 

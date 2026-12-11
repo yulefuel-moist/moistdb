@@ -22,7 +22,7 @@ WITH cte_inactive AS (
         'Nl',
         'Holdhur',
         'Pingvinstång',
-        'Niedrig',
+        -- 'Niedrig',
         'Turaleon',
         'Deliciouss',
         'Brotherofwar',

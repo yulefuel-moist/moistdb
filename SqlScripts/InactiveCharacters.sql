@@ -87,7 +87,7 @@ WITH cte_inactive AS (
         'Alea',
         'Aminth',
         'Gangrecoeur',
-        'Olibanum',
+        --'Olibanum',
         'Mssingno',
         'Ashbringerr',
         'Symm',

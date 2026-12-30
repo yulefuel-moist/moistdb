@@ -103,7 +103,11 @@ WITH cte_inactive AS (
         'Zaiterlo',
         'Snedskaft',
         'Gïovanni',
-        'Kwipe'
+        'Kwipe',
+        'Etowa',
+        'Mezz',
+        'Mèzz',
+        'Hjärterkung'
     )
     UNION
     SELECT * FROM InactiveCharacters
